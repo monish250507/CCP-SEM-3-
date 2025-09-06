@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Software Engineer",
+    "skills": {
+      "aptitude": 0.7,
+      "dsa": 0.9,
+      "communication": 0.6
+    }
+  },
+  {
+    "name": "Data Scientist",
+    "skills": {
+      "aptitude": 0.8,
+      "dsa": 0.7,
+      "communication": 0.5
+    }
+  },
+  {
+    "name": "Teacher",
+    "skills": {
+      "aptitude": 0.6,
+      "dsa": 0.3,
+      "communication": 0.9
+    }
+  }
+]

@@ -1,0 +1,129 @@
+{
+  "aptitude": [
+    {
+      "question": "If the cost of 15 apples is $30, what is the cost of 25 apples?",
+      "options": ["$40", "$45", "$50", "$55"],
+      "answer": "$50"
+    },
+    {
+      "question": "Find the missing number: 2, 6, 12, 20, ?",
+      "options": ["28", "30", "32", "34"],
+      "answer": "30"
+    },
+    {
+      "question": "A train running at 60 km/h crosses a pole in 9 seconds. What is the length of the train?",
+      "options": ["120 m", "150 m", "180 m", "200 m"],
+      "answer": "150 m"
+    },
+    {
+      "question": "If A can do a job in 10 days and B in 15 days, how many days will they take together?",
+      "options": ["6 days", "7 days", "8 days", "9 days"],
+      "answer": "6 days"
+    },
+    {
+      "question": "The average of 10 numbers is 20. What is their sum?",
+      "options": ["100", "150", "200", "250"],
+      "answer": "200"
+    },
+    {
+      "question": "If selling price = $120 and profit = 20%, what is the cost price?",
+      "options": ["$90", "$95", "$100", "$110"],
+      "answer": "$100"
+    },
+    {
+      "question": "A shopkeeper buys an item for $200 and sells it at a 10% loss. What is the selling price?",
+      "options": ["$160", "$170", "$180", "$190"],
+      "answer": "$180"
+    },
+    {
+      "question": "If 12 men can complete a work in 15 days, how many men are required to complete it in 10 days?",
+      "options": ["10", "15", "18", "20"],
+      "answer": "18"
+    },
+    {
+      "question": "What is the next term in the series: 5, 11, 23, 47, ?",
+      "options": ["95", "99", "101", "103"],
+      "answer": "95"
+    },
+    {
+      "question": "The simple interest on $5000 for 2 years at 5% per annum is:",
+      "options": ["$400", "$450", "$500", "$550"],
+      "answer": "$500"
+    }
+  ],
+  "dsa": [
+    {
+      "question": "Write a function to reverse a string in Python."
+    },
+    {
+      "question": "Write a program to find the factorial of a number."
+    }
+  ],
+  "communication": [
+    {
+      "question": "Choose the correct form: She ___ to the market yesterday.",
+      "options": ["go", "goes", "went", "gone"],
+      "answer": "went"
+    },
+    {
+      "question": "Choose the correct verb: Either of the boys ___ guilty.",
+      "options": ["is", "are", "were", "have"],
+      "answer": "is"
+    },
+    {
+      "question": "Identify the tense: I will be going to the office tomorrow.",
+      "options": [
+        "Present Continuous",
+        "Future Continuous",
+        "Future Perfect",
+        "Past Continuous"
+      ],
+      "answer": "Future Continuous"
+    },
+    {
+      "question": "Choose the correct sentence:",
+      "options": [
+        "She don’t like pizza.",
+        "She doesn’t likes pizza.",
+        "She doesn’t like pizza.",
+        "She not like pizza."
+      ],
+      "answer": "She doesn’t like pizza."
+    },
+    {
+      "question": "Fill in the blank: The news ___ shocking.",
+      "options": ["is", "are", "were", "have"],
+      "answer": "is"
+    },
+    {
+      "question": "Choose the correct verb: Mathematics ___ an interesting subject.",
+      "options": ["is", "are", "were", "have"],
+      "answer": "is"
+    },
+    {
+      "question": "Choose the correct tense: By next year, I ___ completed my degree.",
+      "options": ["will", "will have", "have", "had"],
+      "answer": "will have"
+    },
+    {
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He speak English fluently.",
+        "He speaks English fluently.",
+        "He speaking English fluently.",
+        "He spoken English fluently."
+      ],
+      "answer": "He speaks English fluently."
+    },
+    {
+      "question": "Choose the correct option: Neither of the players ___ ready.",
+      "options": ["is", "are", "were", "be"],
+      "answer": "is"
+    },
+    {
+      "question": "Fill in the blank: The teacher and the student ___ present in the class.",
+      "options": ["is", "are", "was", "has"],
+      "answer": "are"
+    }
+  ]
+}

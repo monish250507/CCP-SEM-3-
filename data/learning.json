@@ -1,0 +1,26 @@
+{
+  "Software Engineer": {
+    "roadmap": [
+      "Learn Python/Java",
+      "Master Data Structures & Algorithms",
+      "Build real-world projects",
+      "Prepare for coding interviews"
+    ],
+    "resources": [
+      { "title": "DSA Course (YouTube)", "link": "https://youtu.be/xxxxx" },
+      { "title": "LeetCode", "link": "https://leetcode.com/" }
+    ]
+  },
+  "Data Scientist": {
+    "roadmap": [
+      "Learn Python & Statistics",
+      "Understand Machine Learning",
+      "Work on Kaggle projects",
+      "Build ML portfolio"
+    ],
+    "resources": [
+      { "title": "Intro to Data Science", "link": "https://www.coursera.org/" },
+      { "title": "Kaggle Learn", "link": "https://www.kaggle.com/learn" }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "users": {
+    "karthikeyan s": {
+      "password_hash": "b434c28d6da4facafa1f71413d1d52d1fffa555d929f76dd7d9a8676a0232b07",
+      "profile": {
+        "name": "karthikeyan ",
+        "education": "btech arthificial intelligence and data science",
+        "interests": "competitive coding \n"
+      },
+      "assessment": {
+        "scores": {
+          "aptitude": 0.2,
+          "communication": 0.2,
+          "dsa": 1.0
+        },
+        "answers": {
+          "aptitude": {
+            "Q1": "$40",
+            "Q2": "28",
+            "Q3": "180 m",
+            "Q4": "8 days",
+            "Q5": "150",
+            "Q6": "$90",
+            "Q7": "$180",
+            "Q8": "10",
+            "Q9": "101",
+            "Q10": "$500"
+          },
+          "communication": {
+            "Q1": "went",
+            "Q2": "are",
+            "Q3": "Present Continuous",
+            "Q4": "She don\u2019t like pizza.",
+            "Q5": "were",
+            "Q6": "are",
+            "Q7": "have",
+            "Q8": "He speaks English fluently.",
+            "Q9": "were",
+            "Q10": "was"
+          },
+          "dsa": {
+            "Q1": "fjdj\n",
+            "Q2": "biubh"
+          }
+        }
+      },
+      "progress": {
+        "career": "Software Engineer",
+        "completed": [
+          "DSA fundamentals",
+          "OOP & Python/Java",
+          "Databases",
+          "Web frameworks",
+          "System design (basics)"
+        ]
+      }
+    },
+    "rajesh k": {
+      "password_hash": "a1c2b956f578060fae199ce3955328df0bc6816030f45d3e249500e8255a1dbb",
+      "profile": {
+        "name": "rajesh ",
+        "education": "12 standard",
+        "interests": "coding"
+      },
+      "assessment": {
+        "scores": {
+          "aptitude": 0.3,
+          "communication": 0.4,
+          "dsa": 1.0
+        },
+        "answers": {
+          "aptitude": {
+            "Q1": "$45",
+            "Q2": "32",
+            "Q3": "150 m",
+            "Q4": "7 days",
+            "Q5": "150",
+            "Q6": "$95",
+            "Q7": "$180",
+            "Q8": "18",
+            "Q9": "99",
+            "Q10": "$450"
+          },
+          "communication": {
+            "Q1": "goes",
+            "Q2": "were",
+            "Q3": "Future Continuous",
+            "Q4": "She doesn\u2019t like pizza.",
+            "Q5": "are",
+            "Q6": "were",
+            "Q7": "will have",
+            "Q8": "He speaks English fluently.",
+            "Q9": "are",
+            "Q10": "is"
+          },
+          "dsa": {
+            "Q1": "bjbnnbh",
+            "Q2": "huhngj"
+          }
+        }
+      },
+      "progress": {
+        "career": "",
+        "completed": []
+      }
+    }
+  }
+}
